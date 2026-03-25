@@ -6,16 +6,7 @@
 		<title>Rolldown Safari Repro</title>
 	</head>
 	<body>
-		<div id="app">loading...</div>
-		<script>
-			globalThis.__reproLoaded = false;
-			setTimeout(() => {
-				if (!globalThis.__reproLoaded) {
-					document.querySelector("#app").textContent =
-						"bundle failed before execution";
-				}
-			}, 1500);
-		</script>
+		<div id="app">loading js...</div>
 		<script type="module" src="/src/main.js"></script>
 	</body>
 </html>
