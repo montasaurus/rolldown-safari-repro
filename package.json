@@ -1,0 +1,17 @@
+{
+	"name": "rolldown-safari-repro",
+	"private": true,
+	"type": "module",
+	"scripts": {
+		"build": "vite build",
+		"check-output": "node ./check-output.mjs",
+		"build:check": "vite build && node ./check-output.mjs",
+		"preview": "vite build && vite preview --host --port 4173"
+	},
+	"dependencies": {
+		"arktype": "2.2.0"
+	},
+	"devDependencies": {
+		"vite": "8.0.2"
+	}
+}
